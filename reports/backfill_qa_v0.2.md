@@ -1,4 +1,4 @@
-# Full backfill QA report (v0.2) — 2026-11-22 14:56 UTC
+# Full backfill QA report (v0.2) — 2026-11-29 14:30 UTC
 
 - Universe size: **2993**
 - Completed tickers: **2982**
@@ -30,8 +30,8 @@ Full per-ticker census: `reports/coverage_census_v0.2.csv`
 ## Aggregate coverage
 
 - Median AV quarters: 81
-- Tickers with >=40 quarters (10y): 2233/2982
-- Median price days: 4674
+- Tickers with >=40 quarters (10y): 2231/2982
+- Median price days: 4672
 - Median EDGAR share points: 234
 
 ## CSCO validation vs Yahoo reference
