@@ -1,4 +1,4 @@
-# Full backfill QA report (v0.2) — 2026-11-29 14:30 UTC
+# Full backfill QA report (v0.2) — 2026-12-06 14:44 UTC
 
 - Universe size: **2993**
 - Completed tickers: **2982**
@@ -7,7 +7,7 @@
 
 ## EDGAR shares coverage
 
-- Tickers with 0 EDGAR share points: 27 ['DGICA', 'ELE', 'FRBA', 'GEF', 'GEF-B', 'GFL', 'GTXI', 'HIFS', 'HOLX', 'IMKTA', 'JBS', 'MC', 'NBN', 'NU', 'ODD', 'OZK', 'PAX', 'PDLI', 'PFBC', 'SBT']
+- Tickers with 0 EDGAR share points: 28 ['DGICA', 'ELE', 'FRBA', 'GEF', 'GEF-B', 'GFL', 'GTXI', 'HIFS', 'HOLX', 'IMKTA', 'JBS', 'MC', 'NBN', 'NU', 'NVGS', 'ODD', 'OZK', 'PAX', 'PDLI', 'PFBC']
 - META: **126** share points (v0.1 was META=0, XOM=7)
 - XOM: **22** share points (v0.1 was META=0, XOM=7)
 
@@ -30,8 +30,8 @@ Full per-ticker census: `reports/coverage_census_v0.2.csv`
 ## Aggregate coverage
 
 - Median AV quarters: 81
-- Tickers with >=40 quarters (10y): 2231/2982
-- Median price days: 4672
+- Tickers with >=40 quarters (10y): 2228/2982
+- Median price days: 4671
 - Median EDGAR share points: 234
 
 ## CSCO validation vs Yahoo reference
