@@ -1,13 +1,13 @@
-# Full backfill QA report (v0.2) — 2026-12-20 14:57 UTC
+# Full backfill QA report (v0.2) — 2026-12-27 14:43 UTC
 
-- Universe size: **2993**
+- Universe size: **2994**
 - Completed tickers: **2987**
-- Failed tickers: **6**
+- Failed tickers: **7**
 - Run incomplete (budget hit): **False**
 
 ## EDGAR shares coverage
 
-- Tickers with 0 EDGAR share points: 29 ['DGICA', 'ELE', 'FRBA', 'GEF', 'GEF-B', 'GFL', 'GTXI', 'HIFS', 'HOLX', 'IMKTA', 'JBS', 'MC', 'NBN', 'NU', 'NVGS', 'ODD', 'OZK', 'PAX', 'PDLI', 'PFBC']
+- Tickers with 0 EDGAR share points: 30 ['ANT', 'DGICA', 'ELE', 'FRBA', 'GEF', 'GEF-B', 'GFL', 'GTXI', 'HIFS', 'HOLX', 'IMKTA', 'JBS', 'MC', 'NBN', 'NU', 'NVGS', 'ODD', 'OZK', 'PAX', 'PDLI']
 - META: **126** share points (v0.1 was META=0, XOM=7)
 - XOM: **22** share points (v0.1 was META=0, XOM=7)
 
@@ -15,10 +15,11 @@
 
 - ADRO: `AVError: TIME_SERIES_DAILY_ADJUSTED/ADRO: Invalid API call. Please retry or visit the documentation (https://www.alphavantage.co/documentation/) for TIME_SERIES_DAILY_ADJUSTED.`
 - AKE: `AVError: TIME_SERIES_DAILY_ADJUSTED/AKE: Invalid API call. Please retry or visit the documentation (https://www.alphavantage.co/documentation/) for TIME_SERIES_DAILY_ADJUSTED.`
-- FUL: `AVError: INCOME_STATEMENT/FUL: Invalid API call. Please retry or visit the documentation (https://www.alphavantage.co/documentation/) for INCOME_STATEMENT.`
 - INH: `AVError: TIME_SERIES_DAILY_ADJUSTED/INH: Invalid API call. Please retry or visit the documentation (https://www.alphavantage.co/documentation/) for TIME_SERIES_DAILY_ADJUSTED.`
+- LVWR: `AVError: TIME_SERIES_DAILY_ADJUSTED/LVWR: Invalid API call. Please retry or visit the documentation (https://www.alphavantage.co/documentation/) for TIME_SERIES_DAILY_ADJUSTED.`
 - P5N994: `AVError: TIME_SERIES_DAILY_ADJUSTED/P5N994: Invalid API call. Please retry or visit the documentation (https://www.alphavantage.co/documentation/) for TIME_SERIES_DAILY_ADJUSTED.`
 - TCBI: `AVError: TIME_SERIES_DAILY_ADJUSTED/TCBI: Invalid API call. Please retry or visit the documentation (https://www.alphavantage.co/documentation/) for TIME_SERIES_DAILY_ADJUSTED.`
+- ZBH: `HTTPError: 503 Server Error: Service Unavailable for url: https://www.alphavantage.co/query?function=TIME_SERIES_DAILY_ADJUSTED&symbol=ZBH&apikey=SCYALSFK08VS1VNB&outputsize=full`
 
 Full per-ticker census: `reports/coverage_census_v0.2.csv`
 
@@ -26,7 +27,7 @@ Full per-ticker census: `reports/coverage_census_v0.2.csv`
 
 - Median AV quarters: 81
 - Tickers with >=40 quarters (10y): 2225/2987
-- Median price days: 4646
+- Median price days: 4650
 - Median EDGAR share points: 234
 
 ## CSCO validation vs Yahoo reference
